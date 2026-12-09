@@ -1,7 +1,7 @@
 # Prueba técnica ENERXON: avance y calidad de datos de juntas
 
 Solución a las 4 tareas de `ENUNCIADO_takehome.md`. La explicación (tarea 4) está en
-[`EXPLICACION.md`](EXPLICACION.md).
+[`EXPLICACION.pdf`](EXPLICACION.pdf) (una página) y en [`EXPLICACION.md`](EXPLICACION.md).
 
 ## Contenido
 
