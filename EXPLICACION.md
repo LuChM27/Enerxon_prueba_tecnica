@@ -24,7 +24,7 @@ el código de la junta es más confiable que la columna Línea, porque es su ide
 
 ## Qué no alcancé a hacer
 
-Corregí el bug de la app, la app sigue leyendo el Excel tal cual, con las juntas
+Corregí el bug de la app, pero la app sigue leyendo el Excel tal cual, con las juntas
 duplicadas y las que están en la línea equivocada. Hice una versión que usa los datos ya corregidos (está en `extra/`). No reemplacé la app original porque el enunciado solo pedía arreglar el bug.
 
 Tampoco hice tests para las reglas de error. Los tests que hay revisan el cálculo del
