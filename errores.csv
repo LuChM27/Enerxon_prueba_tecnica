@@ -1,0 +1,22 @@
+﻿junta,regla
+P-110-DX-S02-W04,C. Diámetro no positivo: diámetro -10
+P-110-DX-S03-W02,D. Fechas en orden imposible: soldadura antes de armado o END antes de soldadura
+P-110-DX-S03-W04,A. Estado fuera de la lista válida: estado 'OK' no es válido
+P-120-CS-S05-W06,F. Falta fecha de una etapa ya cumplida: estado 'END aprobado' pero sin fecha de soldadura
+P-120-CS-S06-W04,F. Falta fecha de una etapa ya cumplida: estado 'END aprobado' pero sin fecha de soldadura
+P-140-CS-S05-W03,B. Junta duplicada: la junta aparece más de una vez
+P-140-CS-S05-W06,B. Junta duplicada: la junta aparece más de una vez
+P-140-CS-S06-W04,C. Diámetro no positivo: diámetro -12
+P-150-SS-S06-W02,D. Fechas en orden imposible: soldadura antes de armado o END antes de soldadura
+P-160-DX-S01-W04,F. Falta fecha de una etapa ya cumplida: estado 'END aprobado' pero sin fecha de soldadura
+P-160-DX-S02-W02,"E. Línea no coincide con el código de la junta: dice P-170-DX, el código indica P-160-DX"
+P-160-DX-S03-W04,D. Fechas en orden imposible: soldadura antes de armado o END antes de soldadura
+P-160-DX-S05-W02,D. Fechas en orden imposible: soldadura antes de armado o END antes de soldadura
+P-160-DX-S08-W03,B. Junta duplicada: la junta aparece más de una vez
+P-170-DX-S04-W01,F. Falta fecha de una etapa ya cumplida: estado 'END rechazado' pero sin fecha de soldadura
+P-170-DX-S06-W04,F. Falta fecha de una etapa ya cumplida: estado 'END rechazado' pero sin fecha de soldadura
+P-170-DX-S09-W02,B. Junta duplicada: la junta aparece más de una vez
+P-180-DX-S01-W01,A. Estado fuera de la lista válida: estado 'soldado?' no es válido
+P-180-DX-S04-W06,A. Estado fuera de la lista válida: estado 'OK' no es válido
+P-190-SS-S04-W01,"E. Línea no coincide con el código de la junta: dice P-140-CS, el código indica P-190-SS"
+P-190-SS-S07-W02,D. Fechas en orden imposible: soldadura antes de armado o END antes de soldadura
